@@ -1,8 +1,8 @@
 # Hi, I'm Hao En Fu
 
-I'm a Business and Management student at the University of Glasgow who enjoys turning ideas into working prototypes instead of leaving them on slides.
+I'm a Business and Management student at the University of Glasgow, with exchange experiences in Seoul, Milan, and Singapore. I like turning ideas into working prototypes instead of leaving them on slides.
 
-Without a traditional CS background, I use AI coding assistants to build, test, and iterate on practical tools for everyday and small-business problems. My focus is on whether an idea actually works for real users, and where human judgment still needs to stay in control.
+Without a traditional CS background, I use AI coding tools to build and test software for everyday and business problems. Most of my projects start from something I noticed in coursework, team discussions, or daily life, and I enjoy seeing what actually works when real users try it.
 
 ---
 
@@ -22,7 +22,8 @@ Without a traditional CS background, I use AI coding assistants to build, test, 
 
 ---
 
-## What Drives My Projects
+## How I Think About Building
 
-- **Ideas over slides:** Using AI coding assistance as leverage so a business student can build, break, and ship real prototypes hands-on.
-- **Useful, human-centered AI:** Asking what real problem an AI workflow solves, and keeping rules and human sign-off where mistakes are costly.
+- **From business questions to real tools:** My training is in management, strategy, and operations, so I usually start from a user or workflow bottleneck and use AI tools to test whether a solution holds up in practice.
+- **Practical AI over hype:** I'm interested in where language models and agents genuinely save people time or improve decisions, paired with clean rules and clear product design.
+- **Learning by shipping:** Each project here taught me something different, from four months of refining a local-first desktop app (`ScriptZen`) to teaming up with classmates across hackathons and coursework.
