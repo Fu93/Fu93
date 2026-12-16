@@ -8,17 +8,17 @@ Without a traditional CS background, I use AI coding tools to build and test sof
 
 ## Things I've Built
 
-*(Solo projects below were built independently with AI coding assistance.)*
+*(Projects below were built using AI coding assistance; individual vs. team roles are noted below.)*
 
 | Project | Context | What it does | Try it |
 | :--- | :--- | :--- | :--- |
 | **[ScriptZen (NoScript)](https://github.com/Fu93/NoScript)** | Solo · Built over 4 months for creators and students | Desktop teleprompter hidden from screen capture, with offline Whisper voice sync, resilient recording, and local storage | [Repo](https://github.com/Fu93/NoScript) |
-| **[Everwell](https://github.com/Fu93/everwell)** *(+ [Dashboard](https://github.com/Fu93/everwell-dashboard))* | Solo · MGT4114 course at Glasgow (elderly care) | Wearable care prototype for seniors, families, clinicians, and coordinators, with consent controls and wellness triage notes | [Care App](https://fu93.github.io/everwell/app.html) · [Triage UI](https://fu93.github.io/everwell-dashboard/) |
+| **[Everwell](https://github.com/Fu93/everwell)** *(+ [Dashboard](https://github.com/Fu93/everwell-dashboard))* | Coursework (MGT4114 Group 3) · Built interactive 4-role prototype & triage UI | Wearable care prototype for seniors, families, clinicians, and coordinators, with consent controls and wellness triage notes | [Care App](https://fu93.github.io/everwell/app.html) · [Triage UI](https://fu93.github.io/everwell-dashboard/) |
 | **[TradeOS](https://github.com/Fu93/tradeos)** | Solo · PayPal AI Hackathon (ecommerce returns) | AI reads messy customer messages, clear rules check policy, and the merchant still approves before PayPal moves money | [Live Sandbox](https://tradeos-s33z.onrender.com) · [Repo](https://github.com/Fu93/tradeos) |
 | **[TradeFlow AI](https://github.com/Fu93/tradeflow-ai)** | Solo · Nebius x NVIDIA Hackathon (supplier quotes) | AI helps extract quote details, math calculates counteroffers, and the seller reviews every draft before sending | [Live Desk](https://tradeflow-ai-demo.onrender.com/desk) · [Repo](https://github.com/Fu93/tradeflow-ai) |
 | **[Shared Equipment Rescue](https://github.com/Fu93/shared-equipment-rescue)** | Team · Amazon Developer Hackathon *(teammate led product concept; I handled build and testing)* | Spots affected bookings when shared lab equipment goes down and proposes a replan that waits for human confirmation before writing | [Live Demo](https://shared-equipment-rescue.onrender.com) · [Repo](https://github.com/Fu93/shared-equipment-rescue) |
-| **[PhoenixRepo Pro](https://github.com/Fu93/phoenixrepo-pro)** | Solo · Open Agent Hackathon / SLAY HACKS | Checks prior art before reviving an abandoned repo, using verbatim quotes and a verifiable trace | [Repo](https://github.com/Fu93/phoenixrepo-pro) |
-| **[AxVigil](https://github.com/Fu93/axvigil)** | Solo · Meta AI Hackathon *(useful AI work over pointless puzzles)* | Points AI agents at patching smart contract vulnerabilities and verifies fixes inside an exploit sandbox | [Project Site](https://fu93.github.io/axvigil/) · [Repo](https://github.com/Fu93/axvigil) |
+| **[PhoenixRepo Pro](https://github.com/Fu93/phoenixrepo-pro)** | Solo · Open Agent Hackathon (PhoenixRepo) & SLAY HACKS (PhoenixRepo Pro) | Checks prior art before reviving an abandoned repo, using verbatim quotes and a verifiable trace | [Repo](https://github.com/Fu93/phoenixrepo-pro) |
+| **[AxVigil](https://github.com/Fu93/axvigil)** | Solo · Meta AI Hackathon *(useful AI work over arbitrary minting puzzles)* | Points AI agents at patching smart contract vulnerabilities and verifies fixes inside an exploit sandbox | [Project Site](https://fu93.github.io/axvigil/) · [Repo](https://github.com/Fu93/axvigil) |
 
 ---
 
