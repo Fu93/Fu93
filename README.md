@@ -1,5 +1,7 @@
 # Hi, I'm Hao En Fu
 
+[Personal portfolio](https://haoenfu.me/) · [中文作品集](https://haoenfu.me/zh/)
+
 I'm a Business and Management student at the University of Glasgow, with exchange experiences in Seoul, Milan, and Singapore. I like turning ideas into working prototypes instead of leaving them on slides.
 
 Without a traditional CS background, I use AI coding tools to build and test software for everyday and business problems. Most of my projects start from something I noticed in coursework, team discussions, or daily life, and I enjoy seeing what actually works when real users try it.
